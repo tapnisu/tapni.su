@@ -22,25 +22,6 @@ export default function Index() {
         <Kohaku />
         <h1>{t("name")} (tapnisu)</h1>
         <p>{t("about")}</p>
-
-        <h2>{t("contact")}</h2>
-        <ul>
-          <li>
-            GitHub: <a href="https://github.com/tapnisu">@tapnisu</a>
-          </li>
-          <li>
-            X: <a href="https://x.com/tapnisu">@tapnisu</a>
-          </li>
-          <li>
-            Telegram: <a href="https://t.me/tapnisu">@tapnisu</a>
-          </li>
-          <li>
-            Email: <a href="mailto:aleksei@tapni.su">aleksei@tapni.su</a>
-          </li>
-          <li>
-            Discord: <code>tapnisu</code>
-          </li>
-        </ul>
       </div>
       <div>
         <h2>{t("projects.title")}</h2>
